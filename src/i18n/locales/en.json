@@ -1,0 +1,1245 @@
+{
+  "layout": {
+    "brand": "ZeroPDF",
+    "nav": {
+      "merge": "Merge PDF",
+      "split": "Split PDF",
+      "compress": "Compress PDF",
+      "convert": "Convert PDF",
+      "allTools": "All PDF tools",
+      "home": "Home",
+      "tools": "Tools",
+      "info": "Info",
+      "jpgToPdf": "JPG to PDF",
+      "pdfToJpg": "PDF to JPG",
+      "removePages": "Remove Pages",
+      "organize": "Organize PDF",
+      "rotate": "Rotate PDF",
+      "addPageNumbers": "Add Page Numbers",
+      "addWatermark": "Add Watermark",
+      "features": "Features",
+      "security": "Security",
+      "faq": "FAQ",
+      "protectPdf": "Protect PDF",
+      "unlockPdf": "Unlock PDF"
+    },
+    "footer": {
+      "tagline": "Your files never leave your device.",
+      "sitemap": "Sitemap",
+      "features": "Features",
+      "security": "Security",
+      "faq": "FAQ",
+      "browserBased": "100% Browser-Based",
+      "tools": "Tools",
+      "home": "Home",
+      "info": "Info",
+      "product": "Product",
+      "company": "Company",
+      "legal": "Legal",
+      "about": "About us",
+      "contact": "Contact us",
+      "privacy": "Privacy Policy",
+      "terms": "Terms & Conditions",
+      "copyright": "© 2026 ZeroPDF. 100% Browser-Based. No servers, no uploads.",
+      "sourceCode": "Source code"
+    },
+    "mobileMenu": "Toggle menu",
+    "theme": {
+      "toggle": "Toggle theme",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    }
+  },
+  "components": {
+    "fileDropzone": {
+      "label": "Drop your PDF here",
+      "subtitleNoFile": "or click to browse files",
+      "subtitleWithFile": "Click or drop to replace",
+      "selectButton": "Select PDF file",
+      "dropHint": "or drop a PDF anywhere on this page",
+      "dragOverlay": "Drop it!",
+      "errorNotPdf": "Please select a PDF file",
+      "errorTooBig": "File size exceeds {{max}}MB limit"
+    },
+    "multiFileDropzone": {
+      "label": "Drop your PDFs here",
+      "subtitleNoFile": "Click to browse or drop multiple files",
+      "selectButton": "Select PDF files",
+      "dropHint": "or drop PDFs anywhere on this page",
+      "dragOverlay": "Drop them!",
+      "errorNotPdf": "{{name}}: Not a PDF",
+      "errorTooBig": "{{name}}: Exceeds {{max}}MB limit"
+    },
+    "progressIndicator": {
+      "processing": "Processing...",
+      "complete": "Complete!",
+      "cancel": "Cancel",
+      "cancelled": "Cancelled"
+    },
+    "languageSwitcher": {
+      "label": "Select language"
+    },
+    "toolPageTemplate": {
+      "privacyBadge": "Your Files Never Leave Your Device"
+    },
+    "pageLoader": {
+      "loading": "Loading..."
+    },
+    "dismiss": "Dismiss",
+    "pageCount": "{{count}} page(s) detected"
+  },
+  "home": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "hero": {
+      "title1": "PDF Tools That",
+      "titleHighlight": "Respect",
+      "title2": "Your Privacy",
+      "subtitle": "Compress, split, merge, and more — directly in your browser. No uploads, no servers, no tracking."
+    },
+    "categories": {
+      "organize": "Organize & Manage",
+      "optimize": "Optimize",
+      "convert": "Convert",
+      "editSecurity": "Edit & Annotate",
+      "security": "Security"
+    },
+    "tools": {
+      "merge": "Merge PDF",
+      "mergeDesc": "Combine multiple PDFs into one",
+      "split": "Split PDF",
+      "splitDesc": "Separate one PDF into multiple files",
+      "removePages": "Remove Pages",
+      "removePagesDesc": "Delete specific pages from a file",
+      "organize": "Organize PDF",
+      "organizeDesc": "Sort, rotate, and delete PDF pages",
+      "rotate": "Rotate PDF",
+      "rotateDesc": "Rotate pages within a document",
+      "compress": "Compress PDF",
+      "compressDesc": "Reduce the file size of your PDF",
+      "jpgToPdf": "JPG to PDF",
+      "jpgToPdfDesc": "Convert images to PDF",
+      "pdfToJpg": "PDF to JPG",
+      "pdfToJpgDesc": "Save pages as images",
+      "addPageNumbers": "Add Page Numbers",
+      "addPageNumbersDesc": "Add numbering to pages",
+      "addWatermark": "Add Watermark",
+      "addWatermarkDesc": "Stamp text over every page",
+      "extractPages": "Extract Pages",
+      "extractPagesDesc": "Pull out specific pages from a PDF",
+      "alternateMix": "Alternate & Mix",
+      "alternateMixDesc": "Interleave pages from two PDF files",
+      "pdfToText": "PDF to Text",
+      "pdfToTextDesc": "Extract text content from a PDF",
+      "cropPdf": "Crop PDF",
+      "cropPdfDesc": "Trim margins from PDF pages",
+      "fillPdfForm": "Fill PDF Form",
+      "fillPdfFormDesc": "Fill out interactive PDF form fields",
+      "fillAndSign": "Sign PDF",
+      "fillAndSignDesc": "Draw your signature and place it on a PDF",
+      "protectPdf": "Protect PDF",
+      "protectPdfDesc": "Password-protect your PDF with AES-256 encryption.",
+      "unlockPdf": "Unlock PDF",
+      "unlockPdfDesc": "Remove password protection from a PDF."
+    },
+    "trust": {
+      "heading": "Why Choose Us?",
+      "zeroData": "Zero Data Collection",
+      "zeroDataDesc": "Your files are processed entirely in your browser. We never see them.",
+      "fast": "Lightning Fast",
+      "fastDesc": "No upload wait times. Processing happens instantly on your device.",
+      "offline": "Works Offline",
+      "offlineDesc": "Once loaded, the app works without an internet connection.",
+      "free": "Free Forever",
+      "freeDesc": "No subscriptions, no limits, no hidden costs."
+    }
+  },
+  "features": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Features",
+    "subtitle": "Learn how each ZeroPDF tool works. Every tool processes your files entirely in your browser — no uploads, no servers.",
+    "openTool": "Open Tool",
+    "howItWorks": "How it works",
+    "tipLabel": "Tip {{number}}:",
+    "categories": {
+      "organize": "Organize PDF",
+      "optimize": "Optimize PDF",
+      "convert": "Convert",
+      "editAnnotate": "Edit & Annotate"
+    },
+    "merge": {
+      "name": "Merge PDF",
+      "description": "Combine multiple PDF files into a single document. Upload two or more PDFs, arrange them in the desired order, and merge them into one file. All pages, formatting, and images are preserved.",
+      "howTo": "Drag and drop your PDF files onto the upload area, or click to browse from your device. Reorder the files by dragging them into the correct sequence. Click \"Merge PDF\" to create a single combined document, then download the result.",
+      "tip1": "Files are merged in the order they appear — use drag handles to reorder before merging.",
+      "tip2": "You can merge as many PDFs as you need in a single operation."
+    },
+    "split": {
+      "name": "Split PDF",
+      "description": "Divide a PDF into multiple files. Choose between extracting specific page ranges or splitting every page into individual files. Support for range notation like \"1-3, 5, 7-10\" gives you precise control.",
+      "howTo": "Upload your PDF and choose your split mode. For custom ranges, enter the pages you want — e.g., \"1-5, 8, 10-12\". The tool will extract those pages into a new file. For individual pages, every page becomes its own PDF. Download files individually or as a ZIP archive.",
+      "tip1": "Use the \"All Pages\" mode to split every page into separate files, downloadable as a ZIP.",
+      "tip2": "Range mode supports mixed notation: single pages, ranges, and commas."
+    },
+    "removePages": {
+      "name": "Remove Pages",
+      "description": "Delete unwanted pages from a PDF document. Select pages by clicking their thumbnails — selected pages are marked for removal. The remaining pages are compiled into a new PDF.",
+      "howTo": "Upload your PDF to see a thumbnail view of every page. Click on any page you wish to remove — a visual indicator confirms your selection. Click \"Remove Pages\" to generate a new PDF without the selected pages.",
+      "tip1": "You can select multiple pages to remove in one pass.",
+      "tip2": "At least one page must remain — you cannot delete every page in the document."
+    },
+    "organize": {
+      "name": "Organize PDF",
+      "description": "Rearrange, rotate, or delete pages in your PDF. A visual thumbnail grid lets you drag pages into any order. You can also rotate individual pages or delete them directly from the organizer view.",
+      "howTo": "Upload your PDF to see all pages laid out as thumbnails. Drag and drop thumbnails to reorder pages, click rotate icons to change orientation, or delete specific pages. Once the layout looks right, save the new PDF.",
+      "tip1": "Drag and drop pages to reorder — no need to delete and re-add.",
+      "tip2": "Rotations are applied per-page and preserve the rest of the document."
+    },
+    "rotate": {
+      "name": "Rotate PDF",
+      "description": "Rotate individual pages or the entire document by 90°, 180°, or 270°. Ideal for fixing scanned documents where pages came in sideways or upside-down. All other page content is preserved.",
+      "howTo": "Upload your PDF and view the pages as thumbnails. Select the pages to rotate, choose the rotation angle (90°, 180°, or 270°), and click \"Rotate PDF\". Each selected page is rotated independently.",
+      "tip1": "Rotate multiple pages at once by selecting all the thumbnails you need.",
+      "tip2": "Rotation is additive — rotating a page 90° twice gives you 180°."
+    },
+    "compress": {
+      "name": "Compress PDF",
+      "description": "Reduce the file size of your PDF. Three modes are available: Recommended reduces images to 150 DPI, Lossless lets four engines (MuPDF, pdf-lib, Ghostscript and QPDF) compete for the smallest file without quality loss, and Extreme may turn pages into images for the smallest size, at the cost of selectable text.",
+      "howTo": "Open your PDF, choose a compression mode, and click \"Compress PDF\". In Lossless mode you see live results from each engine as they finish. The smallest file is selected automatically, and you can also download the result of any other engine.",
+      "tip1": "Lossless mode runs four engines sequentially and picks the smallest file — it takes longer but keeps all quality.",
+      "tip2": "Extreme mode rasterizes pages and should only be used when maximum size reduction is needed (text will no longer be selectable).",
+      "tip3": "If the compressed file is larger than the original, the PDF is already well-optimized."
+    },
+    "jpgToPdf": {
+      "name": "JPG to PDF",
+      "description": "Convert one or more images into a PDF document. Supports JPG and PNG formats. Choose A4 or Letter pages, or pages that match the size of each image.",
+      "howTo": "Open your images (JPG or PNG), put them in order and choose the page size. Each image becomes one page. Then download the PDF.",
+      "tip1": "Upload multiple images to create a multi-page PDF in one step.",
+      "tip2": "Image quality is preserved during conversion."
+    },
+    "pdfToJpg": {
+      "name": "PDF to JPG",
+      "description": "Export each page of a PDF as a JPEG image. Every page becomes a separate high-quality image file. All pages are extracted at once and packaged for download.",
+      "howTo": "Upload your PDF. The tool extracts every page as a JPEG image at full resolution. Download images individually or as a ZIP archive containing all pages.",
+      "tip1": "Each page is rendered at its original resolution.",
+      "tip2": "Download all pages at once using the ZIP download option."
+    },
+    "addPageNumbers": {
+      "name": "Add Page Numbers",
+      "description": "Stamp page numbers onto every page of your PDF. Customize the number format, font size, position, and starting number.",
+      "howTo": "Open your PDF and choose where the numbers appear (e.g., bottom-right, top-center), the number format, the starting number and the font size. Click \"Add Page Numbers\" to apply.",
+      "tip1": "Formats include plain numbers, \"Page 1 of 10\" and Roman numerals.",
+      "tip2": "The starting number can be any value — useful for continuing numbering across multiple documents."
+    },
+    "addWatermark": {
+      "name": "Add Watermark",
+      "description": "Stamp a text watermark on every page of your PDF. Control size, color, opacity, rotation and position. Perfect for branding, confidentiality labels, or draft markings.",
+      "howTo": "Open your PDF and enter the watermark text. Choose between a repeating pattern and a single centered stamp, and adjust size, color, opacity and rotation while you watch the preview. Then click \"Add Watermark\".",
+      "tip1": "Text watermarks support custom opacity — use a semi-transparent setting for \"DRAFT\" or \"CONFIDENTIAL\" stamps.",
+      "tip2": "Any script works, including Chinese, Arabic and emoji."
+    },
+    "general": {
+      "heading": "General Usage Notes",
+      "uploading": "Uploading Files",
+      "uploadingDesc": "You can drag and drop files onto the upload area, or click to browse your device. Files are processed locally — they are not uploaded to any server. The upload step simply loads the file into your browser's memory.",
+      "speed": "Processing Speed",
+      "speedDesc": "Since all processing happens on your device, speed depends on your computer's CPU and RAM, as well as the size and complexity of your PDF. Large files with many pages or high-resolution images will take longer. There is no server queue or upload time to contend with.",
+      "downloading": "Downloading Results",
+      "downloadingDesc": "Processed files are delivered as a browser download — nothing is stored permanently. Files exist only in your browser's memory during the session and are cleared when you close the tab or navigate away.",
+      "fileSize": "File Size Limit",
+      "fileSizeDesc": "Each file is limited to 100 MB. This ensures stable performance across all devices. For larger PDFs, consider splitting the file first using the Split PDF tool.",
+      "browsers": "Recommended Browsers",
+      "browsersDesc": "ZeroPDF works best in Chrome, Firefox, Safari, and Edge. Keep your browser up to date for the best performance. WebAssembly support is required — all modern browsers released in recent years include it."
+    }
+  },
+  "faq": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about ZeroPDF and how it keeps your documents private.",
+    "q1": {
+      "question": "Do you keep a copy of my processed files?",
+      "answer": "No. ZeroPDF processes everything entirely on your device. Your files are never uploaded to any server — they stay in your browser's memory and are automatically cleared when you close the tab or navigate away. There is simply no place for us to store them."
+    },
+    "q2": {
+      "question": "Are my files safe with your service?",
+      "answer": "Absolutely. Because all processing happens client-side, your files never leave your device. There are no uploads, no servers to breach, and no third-party infrastructure handling your documents. The app is served over HTTPS so the code itself cannot be tampered with in transit."
+    },
+    "q3": {
+      "question": "What are the system requirements?",
+      "answer": "ZeroPDF works in any modern browser — Chrome, Firefox, Safari, and Edge. For best performance, we recommend keeping your browser up to date. The tools use WebAssembly (WASM) for heavy lifting, which is supported by all major browsers released in the last few years."
+    },
+    "q4": {
+      "question": "How do I process my files?",
+      "answer": "Simply navigate to the tool you need, then drag and drop your PDF onto the drop zone. You can also click the drop zone to browse files from your device. Once a file is loaded, configure the tool settings and hit the action button — everything runs locally in your browser."
+    },
+    "q5": {
+      "question": "Why does processing take so long?",
+      "answer": "Processing speed depends on your device's CPU and RAM, as well as the size and complexity of your PDF. Large files with many pages or high-resolution images will take longer than small, simple documents. Since everything runs locally, there's no server queue or internet latency to worry about."
+    },
+    "q6": {
+      "question": "Can I work offline?",
+      "answer": "Yes! Once ZeroPDF has loaded in your browser, all tools work without an internet connection. You can disconnect entirely and every feature — compress, merge, split, convert, and more — will continue to function."
+    },
+    "q7": {
+      "question": "Is there a file size limit?",
+      "answer": "Each file is limited to 100 MB. This is a browser-level constraint to ensure stable performance across devices. If you have a larger PDF, try splitting it into smaller files first using the Split tool."
+    },
+    "q8": {
+      "question": "What file types are supported?",
+      "answer": "Most tools accept PDF files (.pdf). The JPG to PDF tool accepts common image formats including JPG/JPEG and PNG. The PDF to JPG tool outputs each page as a JPEG image. All processing maintains the highest quality possible for the selected mode."
+    },
+    "q9": {
+      "question": "Do I need to create an account?",
+      "answer": "No. ZeroPDF does not require registration, accounts, or sign-in. "
+    },
+    "q10": {
+      "question": "Can I use ZeroPDF on mobile?",
+      "answer": "Yes. ZeroPDF is fully responsive and works on any modern mobile browser on iOS or Android. The interface adapts to your screen size, and the tools run directly on your phone's processor."
+    }
+  },
+  "security": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Security",
+    "subtitle": "ZeroPDF is built from the ground up with a single principle: your files should never leave your device. Here's how we make that guarantee real.",
+    "howItWorks": {
+      "heading": "How ZeroPDF Processes Your Files",
+      "step1": {
+        "title": "1. Load in Browser",
+        "body": "Your file is loaded into your browser's memory (RAM). No data is sent over the network — the file stays on your device."
+      },
+      "step2": {
+        "title": "2. Process Locally",
+        "body": "JavaScript and WebAssembly engines run directly on your CPU to compress, merge, split, or convert your PDF. Everything happens inside a browser sandbox."
+      },
+      "step3": {
+        "title": "3. Download Result",
+        "body": "The processed file is delivered as a local browser download. When you close the tab, all file data in memory is released and unrecoverable."
+      }
+    },
+    "pillars": {
+      "heading": "Security Pillars",
+      "clientSide": {
+        "title": "100% Client-Side",
+        "body": "Every tool runs exclusively in your browser. There is no backend to send files to — even if we wanted your data, we have no way to receive it."
+      },
+      "https": {
+        "title": "HTTPS + HSTS",
+        "body": "The application code is delivered over encrypted HTTPS with HSTS enforcement, preventing man-in-the-middle attacks and code tampering in transit."
+      },
+      "sandbox": {
+        "title": "Browser Sandbox",
+        "body": "WebAssembly runs inside your browser's security sandbox with the same origin policy. It cannot access your filesystem, network, or other tabs."
+      },
+      "zeroData": {
+        "title": "Zero Data Collection",
+        "body": "No analytics, no tracking pixels, no telemetry, no cookies (beyond language preference). We have no idea which tools you use or how often."
+      }
+    },
+    "never": {
+      "heading": "What We Never Do",
+      "items": [
+        "Never upload your files to any server",
+        "Never store or cache your documents",
+        "Never read, scan, or analyze your file contents",
+        "Never require an account or personal information",
+        "Never use third-party analytics or tracking"
+      ]
+    },
+    "comparison": {
+      "heading": "ZeroPDF vs. Cloud-Based Tools",
+      "zeropdf": "ZeroPDF",
+      "cloud": "Cloud Tools",
+      "rows": [
+        {
+          "label": "File location",
+          "zeropdf": "Stays on your device",
+          "cloud": "Uploaded to remote servers"
+        },
+        {
+          "label": "Processing",
+          "zeropdf": "Your CPU & browser",
+          "cloud": "Third-party servers"
+        },
+        {
+          "label": "Internet required",
+          "zeropdf": "Only for initial page load",
+          "cloud": "Required for every operation"
+        },
+        {
+          "label": "Account needed",
+          "zeropdf": "Never",
+          "cloud": "Usually required"
+        },
+        {
+          "label": "Data retention",
+          "zeropdf": "Zero — cleared when tab closes",
+          "cloud": "Varies by provider"
+        },
+        {
+          "label": "Privacy risk",
+          "zeropdf": "None — we can't access files",
+          "cloud": "Server breach, insider access, subpoena"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Still have questions?",
+      "body": "Read our Privacy Policy for the full details on how we handle your data, or get in touch — we're happy to answer any security questions.",
+      "privacy": "Read Privacy Policy",
+      "contact": "Contact Us"
+    }
+  },
+  "sitemap": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Sitemap",
+    "subtitle": "All pages available on ZeroPDF.",
+    "organize": "Organize & Manage",
+    "optimize": "Optimize",
+    "convert": "Convert",
+    "editSecurity": "Edit & Security",
+    "info": "Information"
+  },
+  "compress": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Compress PDF",
+    "subtitle": "Reduce your PDF file size while maintaining quality.",
+    "quality": "Compression Quality",
+    "recommended": "Recommended Compression",
+    "recommendedDesc": "Good quality, good compression. Optimal balance for standard PDFs.",
+    "recommendedBadge": "Recommended",
+    "recommendedTag": "Optimal",
+    "extreme": "Extreme Compression",
+    "extremeDesc": "Less quality, high compression. Maximum file size reduction.",
+    "extremeTag": "Smallest",
+    "lossless": "Less Compression",
+    "losslessDesc": "High quality, less compression. Zero quality loss across 4 engines.",
+    "losslessTag": "Zero Loss",
+    "compressionLevel": "Compression Level",
+    "lowerCompression": "Lower Compression",
+    "higherCompression": "Higher Compression",
+    "compressBtn": "Compress PDF",
+    "starting": "Starting compression...",
+    "preparing": "Preparing lossless engines...",
+    "running": "Running {{engine}} ({{current}}/{{total}})...",
+    "finished": "Finished {{engine}}",
+    "ranking": "Ranking results...",
+    "extremeRunning": "Running extreme compression...",
+    "recommendedRunning": "Running recommended compression...",
+    "optimizingLossless": "Optimizing streams with lossless engines...",
+    "complete": "Compression complete",
+    "engineResults": "Engine Results (live)",
+    "runningStatus": "Running...",
+    "failed": "Failed: {{error}}",
+    "download": "Download",
+    "compressionComplete": "Compression Complete!",
+    "bestResult": "Best result: {{engine}}",
+    "originalSize": "Original Size",
+    "bestCompressedSize": "Best Compressed Size",
+    "percentSmaller": "{{percent}}% smaller",
+    "alreadyOptimized": "This PDF is already well-optimized",
+    "engineResultsTitle": "Lossless Engine Results (best first)",
+    "best": "Best",
+    "downloadBest": "Download Best Result",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "error": "Error",
+    "unknownError": "Unknown compression error",
+    "allFailed": "All compression engines failed",
+    "label": "Drop your PDF here to compress",
+    "compressing": "Compressing your PDF...",
+    "failedCompress": "Failed to compress PDF",
+    "bestLabel": "(Best)",
+    "percentLarger": "{{percent}}% larger"
+  },
+  "split": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Split PDF",
+    "subtitle": "Extract specific pages or split every page into individual PDF files.",
+    "pageCount": "{{count}} pages detected",
+    "splitModes": "Split Modes",
+    "rangeMode": "Split by Range",
+    "rangeModeDesc": "Extract specific pages using range notation (e.g., 1-3, 5, 7-10)",
+    "allPagesMode": "All Pages",
+    "allPagesModeDesc": "Extract every page as an individual PDF file",
+    "enterRanges": "Enter page ranges",
+    "rangePlaceholder": "e.g., 1-3, 5, 7-10",
+    "splitBtn": "Split PDF",
+    "processing": "Splitting your PDF...",
+    "downloadResult": "Download",
+    "downloadAllZip": "Download All as ZIP",
+    "splitComplete": "Split Complete!",
+    "extractedPages": "Extracted {{count}} page(s)",
+    "resultTitle": "Your Split Result",
+    "zipFileName": "split_pages.zip",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "errorParsingRange": "Please enter valid page ranges.",
+    "errorOutOfBounds": "Please enter ranges between 1 and {{total}}.",
+    "label": "Drop your PDF here to split",
+    "loadingPages": "Loading PDF pages...",
+    "page": "page",
+    "pages": "pages",
+    "changeFile": "Change file",
+    "previewOf": "Preview of page {{number}}",
+    "previewUnavailable": "Preview unavailable",
+    "rendering": "Rendering...",
+    "showingFirst": "Showing first {{count}} pages in preview.",
+    "extractMode": "Extract mode:",
+    "extractAllPages": "Extract all pages",
+    "selectPages": "Select pages",
+    "pagesToExtract": "Pages to extract:",
+    "mergeCheckbox": "Merge extracted pages into one PDF file.",
+    "infoMerged": "Selected pages will be merged into one PDF file.",
+    "infoSeparate": "Selected pages will be converted into separate PDF files. {{count}} PDF {{file}} will be created.",
+    "infoAll": "All pages will be converted into separate PDF files. {{count}} PDF {{file}} will be created.",
+    "splittingPages": "Splitting pages...",
+    "extractingPages": "Extracting pages...",
+    "failedSplit": "Failed to split PDF",
+    "failedRead": "Failed to read PDF",
+    "noPagesSpecified": "No pages specified",
+    "invalidRange": "Invalid range",
+    "trySplitAgain": "Try Split Again",
+    "createdFiles": "Created {{count}} {{file}} from {{total}} pages",
+    "fileSingular": "file",
+    "filePlural": "files",
+    "errorReadingPdf": "Failed to read PDF",
+    "errorNoPagesSpecified": "No pages specified",
+    "errorInvalidRange": "Invalid range",
+    "errorFailedToSplit": "Failed to split PDF",
+    "fileDropzoneLabel": "Drop your PDF here to split",
+    "defaultZipBaseName": "split_pages",
+    "pageSingular": "page",
+    "pagePlural": "pages",
+    "infoMergeSelectedPages": "Selected pages will be merged into one PDF file.",
+    "extractModeLabel": "Extract mode:",
+    "extractAllPagesBtn": "Extract all pages",
+    "selectPagesBtn": "Select pages",
+    "pagesToExtractLabel": "Pages to extract:",
+    "pagesToExtractPlaceholder": "1-2,4-6",
+    "mergeExtractedPagesCheckbox": "Merge extracted pages into one PDF file.",
+    "splittingPagesProgress": "Splitting pages...",
+    "extractingPagesProgress": "Extracting pages..."
+  },
+  "merge": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Merge PDF",
+    "subtitle": "Combine multiple PDFs into a single document. Drag to reorder.",
+    "filesSelected": "{{count}} file(s) selected",
+    "dragToReorder": "Drag files to reorder them",
+    "mergeBtn": "Merge PDFs",
+    "addMoreFiles": "Add more files",
+    "processing": "Merging your PDFs...",
+    "complete": "Merge complete!",
+    "download": "Download Merged PDF",
+    "tryAgain": "Try Again",
+    "error": "Error",
+    "needTwoFiles": "Please select at least 2 PDF files.",
+    "label": "Drop PDFs to merge",
+    "filesToMerge": "Files to Merge ({{count}})",
+    "clearAll": "Clear All",
+    "moveUp": "Move Up",
+    "moveDown": "Move Down",
+    "removeFile": "Remove file",
+    "readyMessage": "Your merged PDF is ready ({{size}})",
+    "tryAnother": "Try Another",
+    "dismiss": "Dismiss",
+    "failedMerge": "Failed to merge PDFs",
+    "failedError": "Failed to merge PDFs",
+    "outputFileName": "merged.pdf",
+    "dropLabel": "Drop PDFs to merge"
+  },
+  "removePages": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Remove Pages",
+    "subtitle": "Click on pages you want to remove, then download the new PDF.",
+    "pagesDetected": "{{count}} page(s) detected",
+    "selectedToRemove": "{{count}} page(s) selected for removal",
+    "removeBtn": "Remove Selected Pages",
+    "processing": "Removing pages...",
+    "complete": "Done!",
+    "download": "Download Result",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "label": "Drop your PDF here to remove pages",
+    "loading": "Reading PDF...",
+    "pagesToRemove": "{{count}} page(s) — select pages to remove",
+    "selectAll": "Select All",
+    "clear": "Clear",
+    "page": "Page {{num}}",
+    "selectedInfo": "{{count}} selected for removal",
+    "clickToSelect": "Click pages to select them for removal",
+    "cancel": "Cancel",
+    "removingBtn": "Remove {{count}} Pages",
+    "removingPages": "Removing pages...",
+    "pagesRemoved": "Pages Removed!",
+    "removedInfo": "Removed {{removed}} page(s). {{remaining}} page(s) remaining.",
+    "downloadPdf": "Download PDF",
+    "processAnother": "Process Another",
+    "failedRemove": "Failed to remove pages",
+    "failedRead": "Failed to read PDF",
+    "cannotRemoveAll": "Cannot remove all pages. At least one page must remain."
+  },
+  "rotatePdf": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Rotate PDF",
+    "subtitle": "Rotate pages left or right. Select pages to rotate individually.",
+    "pagesDetected": "{{count}} page(s) detected",
+    "rotateLeft": "Rotate Left 90°",
+    "rotateRight": "Rotate Right 90°",
+    "rotate180": "Rotate 180°",
+    "applyBtn": "Apply Rotation",
+    "processing": "Rotating pages...",
+    "complete": "Rotation complete!",
+    "download": "Download Result",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "label": "Drop your PDF here to rotate",
+    "loading": "Reading PDF...",
+    "clickToRotate": "— click to rotate 90°",
+    "rotateAll90": "Rotate All 90°",
+    "rotateAll180": "Rotate All 180°",
+    "page": "Page {{num}}",
+    "willBeRotated": "{{count}} will be rotated",
+    "clickToSelect": "Click pages to rotate them",
+    "cancel": "Cancel",
+    "pagesRotated": "Pages Rotated!",
+    "rotatedInfo": "{{count}} page(s) rotated successfully.",
+    "downloadPdf": "Download PDF",
+    "processAnother": "Process Another",
+    "failedRead": "Failed to read PDF",
+    "failedRotate": "Failed to rotate pages",
+    "errorReadingPdf": "Failed to read PDF",
+    "errorRotatingPages": "Failed to rotate pages",
+    "readingPdf": "Reading PDF...",
+    "clickPagesToRotate": "Click pages to rotate them"
+  },
+  "organizePdf": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Organize PDF",
+    "subtitle": "Drag and drop pages to reorder, rotate, or delete them.",
+    "pagesDetected": "{{count}} page(s) detected",
+    "applyBtn": "Apply Changes",
+    "processing": "Organizing pages...",
+    "complete": "Done!",
+    "download": "Download Result",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "rotate": "Rotate",
+    "delete": "Delete",
+    "label": "Drop your PDF here to organize",
+    "loading": "Reading PDF...",
+    "instructions": "{{count}} page(s) — drag to reorder, click ✕ to remove",
+    "page": "Page {{num}}",
+    "deletedPages": "Deleted pages (click to restore):",
+    "deleted": "deleted",
+    "pagesInOrder": "{{count}} pages in new order",
+    "dragInstructions": "Drag pages to reorder or click ✕ to remove",
+    "cancel": "Cancel",
+    "pdfOrganized": "PDF Organized!",
+    "organizedInfo": "{{count}} pages in your new PDF.",
+    "downloadPdf": "Download PDF",
+    "processAnother": "Process Another",
+    "failedRead": "Failed to read PDF",
+    "failedOrganize": "Failed to organize PDF",
+    "cannotDeleteAll": "Cannot delete all pages. At least one page must remain.",
+    "dismiss": "Dismiss"
+  },
+  "jpgToPdf": {
+    "selectFiles": "Select image files",
+    "dropHint": "or drop JPG and PNG files anywhere on this page",
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "JPG to PDF",
+    "subtitle": "Convert images into a single PDF file.",
+    "pageOrientation": "Page Orientation",
+    "portrait": "Portrait",
+    "landscape": "Landscape",
+    "margins": "Margins",
+    "noMargins": "None",
+    "smallMargins": "Small",
+    "normalMargins": "Normal",
+    "convertBtn": "Convert to PDF",
+    "processing": "Converting images to PDF...",
+    "complete": "Conversion complete!",
+    "download": "Download PDF",
+    "tryAgain": "Try Again",
+    "label": "Drop images here or click to browse",
+    "supportedFormats": "Supports JPG, JPEG, PNG",
+    "pageSize": "Page Size:",
+    "images": "{{count}} image(s)",
+    "clearAll": "Clear All",
+    "pdfCreated": "PDF Created!",
+    "createdInfo": "{{count}} image(s) converted to PDF.",
+    "convertMore": "Convert More",
+    "failedConvert": "Failed to convert images",
+    "loading": "Loading...",
+    "dismiss": "Dismiss"
+  },
+  "pdfToJpg": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "PDF to JPG",
+    "subtitle": "Export each page as a JPEG image.",
+    "convertBtn": "Convert to JPG",
+    "processing": "Exporting pages to JPG...",
+    "complete": "Done!",
+    "downloadAllZip": "Download All as ZIP",
+    "download": "Download",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "label": "Drop your PDF here to convert",
+    "loading": "Reading PDF...",
+    "info": "{{name}} — {{count}} page(s)",
+    "format": "Format",
+    "jpg": "JPG",
+    "png": "PNG",
+    "dpi": "DPI",
+    "quality": "Quality",
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "cancel": "Cancel",
+    "convertJpg": "Convert to JPG",
+    "convertPng": "Convert to PNG",
+    "convertingPage": "Converting page {{current}} of {{total}}...",
+    "imageCount": "{{count}} image(s) — {{size}} total",
+    "processAnother": "Process Another",
+    "downloadImage": "Download Image",
+    "pageLabel": "Page {{num}}",
+    "pageInfo": "Page {{num}} — {{size}}",
+    "failedRead": "Failed to read PDF",
+    "failedConvert": "Failed to convert PDF",
+    "reading": "Reading PDF...",
+    "formatJpg": "JPG",
+    "formatPng": "PNG",
+    "convertToPng": "Convert to PNG"
+  },
+  "addPageNumbers": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Add Page Numbers",
+    "subtitle": "Add page numbers to your PDF document.",
+    "position": "Position",
+    "positionOptions": {
+      "topLeft": "Top Left",
+      "topCenter": "Top Center",
+      "topRight": "Top Right",
+      "bottomLeft": "Bottom Left",
+      "bottomCenter": "Bottom Center",
+      "bottomRight": "Bottom Right"
+    },
+    "startingNumber": "Starting Number",
+    "fontSize": "Font Size",
+    "pages": "Pages",
+    "allPages": "All Pages",
+    "customRange": "Custom Range",
+    "applyBtn": "Add Page Numbers",
+    "processing": "Adding page numbers...",
+    "complete": "Done!",
+    "download": "Download Result",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "label": "Drop your PDF here to number",
+    "format": "Format",
+    "formats": {
+      "numeric": "1, 2, 3...",
+      "roman": "i, ii, iii...",
+      "pageOfN": "Page 1 of N"
+    },
+    "margin": "Margin (pt)",
+    "cancel": "Cancel",
+    "pageNumbersAdded": "Page Numbers Added!",
+    "addedInfo": "Numbers added at {{position}} position.",
+    "downloadPdf": "Download PDF",
+    "processAnother": "Process Another",
+    "failedAdd": "Failed to add page numbers"
+  },
+  "addWatermark": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Add Watermark",
+    "subtitle": "Stamp text or images over your PDF.",
+    "watermarkType": "Watermark Type",
+    "text": "Text",
+    "image": "Image",
+    "watermarkText": "Watermark Text",
+    "textPlaceholder": "e.g., DRAFT, CONFIDENTIAL",
+    "fontSize": "Font Size",
+    "fontColor": "Font Color",
+    "colors": {
+      "black": "Black",
+      "gray": "Gray",
+      "red": "Red",
+      "blue": "Blue",
+      "green": "Green"
+    },
+    "opacity": "Opacity",
+    "rotation": "Rotation",
+    "uploadImage": "Upload Image",
+    "applyBtn": "Add Watermark",
+    "processing": "Adding watermark...",
+    "complete": "Done!",
+    "download": "Download Result",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "label": "Drop your PDF here to watermark",
+    "style": "Style",
+    "tiled": "Tiled (Repeating)",
+    "singleCenter": "Single Center",
+    "xPosition": "X Axis Position: {{value}}px",
+    "yPosition": "Y Axis Position: {{value}}px",
+    "color": "Color",
+    "fontSizeValue": "Font Size: {{value}}",
+    "opacityValue": "Opacity: {{percent}}%",
+    "rotationValue": "Rotation: {{angle}}°",
+    "preview": "Preview",
+    "cancel": "Cancel",
+    "watermarkAdded": "Watermark Added!",
+    "addedInfo": "\"{{text}}\" watermark applied to all pages.",
+    "downloadPdf": "Download PDF",
+    "processAnother": "Process Another",
+    "failedAdd": "Failed to add watermark",
+    "defaultText": "DRAFT",
+    "previewFallback": "Preview will appear here",
+    "previewError": "Could not load preview",
+    "previewWillStillWork": "You can still apply the watermark",
+    "completeMessage": "Watermark Added!",
+    "downloadBtn": "Download PDF"
+  },
+  "privacy": {
+    "lastUpdated": "Last Updated: May 31, 2026",
+    "title": "Privacy Policy",
+    "intro": "At ZeroPDF, your privacy is not just a policy — it is the foundation of our product. This Privacy Policy explains how we handle your information when you use our website and services.",
+    "corePromise": "ZeroPDF is a 100% client-side application. All PDF processing happens locally in your browser. We do not upload, store, or collect your files. We have no servers to store them on. This document explains what that means in detail.",
+    "infoWeCollect": {
+      "title": "1. Information We Do NOT Collect",
+      "intro": "To be absolutely clear, here is what ZeroPDF does not collect, store, or transmit:",
+      "items": [
+        {
+          "title": "Your Files",
+          "body": "PDFs, images, and any other documents you load into ZeroPDF are never uploaded to any server. They exist only in your browser's memory (RAM) during your session and are automatically cleared when you close the tab or navigate away."
+        },
+        {
+          "title": "File Contents",
+          "body": "The content of your documents — text, images, metadata, form data, signatures — is never read, scanned, analyzed, or transmitted by ZeroPDF. Processing happens entirely inside your browser's JavaScript and WebAssembly runtime."
+        },
+        {
+          "title": "Personal Information",
+          "body": "We do not require registration, accounts, or sign-in. We do not collect names, email addresses, phone numbers, or any other personally identifiable information."
+        },
+        {
+          "title": "Usage Analytics",
+          "body": "ZeroPDF does not use analytics scripts, tracking pixels, or telemetry. We do not track which tools you use, how long you spend on the site, or any other behavioral data."
+        },
+        {
+          "title": "Cookies & Tracking",
+          "body": "We do not use tracking cookies, advertising cookies, or third-party tracking services. The only cookies that may be set are strictly necessary functional cookies (e.g., remembering your language preference)."
+        }
+      ]
+    },
+    "howProcessing": {
+      "title": "2. How Your Files Are Processed",
+      "intro": "Every PDF operation — compression, merging, splitting, rotating, watermarking, and conversion — is performed entirely on your device. Here is how it works:",
+      "steps": [
+        {
+          "title": "Step 1: Local Loading",
+          "body": "When you select a file, it is loaded into your browser's memory. No network request is made — the file stays on your device."
+        },
+        {
+          "title": "Step 2: Client-Side Processing",
+          "body": "Our JavaScript and WebAssembly (WASM) engines process your file directly in the browser. Libraries like pdf-lib, MuPDF (compiled to WASM), Ghostscript (WASM), and QPDF (WASM) run locally on your CPU."
+        },
+        {
+          "title": "Step 3: Local Download",
+          "body": "The processed file is delivered back to you as a browser download. The result file is never stored on any server — there are no servers to store it on."
+        },
+        {
+          "title": "Step 4: Memory Cleanup",
+          "body": "When you close the tab, navigate away, or load a new file, all file data in memory is released and cannot be recovered."
+        }
+      ]
+    },
+    "infrastructure": {
+      "title": "3. Our Infrastructure",
+      "intro": "ZeroPDF is a static website. This means:",
+      "items": [
+        "There is no backend server, no API, and no database.",
+        "The website is served as a set of static HTML, CSS, JavaScript, and WASM files.",
+        "All computation happens on the client (your device).",
+        "We use standard HTTPS encryption to protect the application code during delivery to your browser.",
+        "We do not have the technical capability to receive, store, or process your files — even if we wanted to."
+      ]
+    },
+    "thirdParty": {
+      "title": "4. Third-Party Services",
+      "intro": "ZeroPDF does not integrate with any third-party analytics, advertising, or data processing services. Specifically:",
+      "items": [
+        "No Google Analytics, no Facebook Pixel, no Hotjar, no Intercom.",
+        "No third-party CDN or proxy that could log your requests or file contents.",
+        "No third-party authentication providers (no 'Sign in with Google', etc.).",
+        "No embedded third-party widgets, comment systems, or social media buttons."
+      ]
+    },
+    "children": {
+      "title": "5. Children's Privacy",
+      "body": "ZeroPDF does not knowingly collect any personal information from anyone, including children under the age of 13. Because we collect no data and require no registration, our service is equally private for users of all ages. If you have concerns, please contact us at info@zeropdf.org."
+    },
+    "changes": {
+      "title": "6. Changes to This Privacy Policy",
+      "body": "We may update this Privacy Policy from time to time. When we do, we will revise the 'Last Updated' date at the top of this page. We encourage you to review this policy periodically. Changes are effective immediately upon posting."
+    },
+    "contact": {
+      "title": "7. Contact Us",
+      "body": "If you have questions, concerns, or feedback about this Privacy Policy or ZeroPDF's privacy practices, please contact us at info@zeropdf.org. Since we collect no user data, we have no 'data protection officer' — there is simply no data to protect."
+    }
+  },
+  "terms": {
+    "lastUpdated": "Last Updated: December 28, 2026",
+    "title": "Terms & Conditions",
+    "intro": "Please read these Terms and Conditions carefully before using the ZeroPDF website and services.",
+    "acceptance": {
+      "title": "1. Acceptance of Terms",
+      "body": "By accessing or using ZeroPDF ('the Service'), you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use the Service. Your continued use of the Service constitutes acceptance of any future revisions to these terms."
+    },
+    "description": {
+      "title": "2. Description of Service",
+      "body": "ZeroPDF is a free, browser-based PDF processing tool. All processing is performed client-side — meaning on your own device, using your browser's JavaScript and WebAssembly capabilities. ZeroPDF does not upload your files to any server. The Service provides tools including but not limited to: PDF compression, merging, splitting, page removal, rotation, organization, image-to-PDF conversion, PDF-to-image conversion, page numbering, and watermarking.",
+      "features": [
+        "100% client-side processing — no uploads, no servers.",
+        "No registration or account required.",
+        "Free to use with no paid tiers or subscriptions.",
+        "Works offline after initial page load."
+      ]
+    },
+    "userResponsibilities": {
+      "title": "3. User Responsibilities",
+      "body": "As a user of ZeroPDF, you agree that:",
+      "items": [
+        "You are responsible for the files you process using the Service. ZeroPDF does not examine, monitor, or moderate the content of your files — because it cannot. Your files never leave your device.",
+        "You will not use the Service for any unlawful purpose or in violation of any applicable laws or regulations.",
+        "You are responsible for maintaining backups of your original files. While ZeroPDF does not modify your original files (it creates new output files), browser-based processing carries inherent risks.",
+        "You understand that ZeroPDF is a tool provided as-is, and you use it at your own discretion and risk."
+      ]
+    },
+    "intellectualProperty": {
+      "title": "4. Intellectual Property",
+      "body": "ZeroPDF is free software. Its source code is available under the GNU Affero General Public License, version 3, and you may use, study, change and share it under the terms of that license. The ZeroPDF name and logo are not covered by the license. The PDF engines and other components it includes remain under the licenses of their authors.",
+      "userContent": "ZeroPDF claims no ownership over the files you process. Your documents remain entirely your property. We cannot access, view, or claim rights over your files — because they never leave your device."
+    },
+    "disclaimer": {
+      "title": "5. Disclaimer of Warranties",
+      "body": "THE SERVICE IS PROVIDED 'AS IS' AND 'AS AVAILABLE', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.",
+      "specificDisclaimers": [
+        "ZeroPDF makes no warranty that the Service will meet your specific requirements or that the output files will be error-free or suitable for your intended use.",
+        "ZeroPDF makes no warranty regarding processing speed, which depends entirely on your device's hardware (CPU, RAM) and browser implementation.",
+        "ZeroPDF makes no warranty that the Service will be uninterrupted, timely, secure, or error-free.",
+        "ZeroPDF is not responsible for browser crashes, memory exhaustion, or data loss that may occur during client-side processing of large or complex PDF files.",
+        "ZeroPDF does not guarantee that compressed or processed files will meet any particular file size reduction target."
+      ]
+    },
+    "limitation": {
+      "title": "6. Limitation of Liability",
+      "body": "To the fullest extent permitted by applicable law, ZeroPDF shall not be liable for any direct, indirect, incidental, special, consequential, or exemplary damages, including but not limited to:",
+      "damages": [
+        "Loss of data, files, or content resulting from browser crashes, memory errors, or unexpected behavior during client-side processing.",
+        "Device performance issues, battery drain, or hardware strain caused by CPU-intensive WebAssembly operations.",
+        "Damages resulting from interruptions, errors, or the inability to use the Service.",
+        "Any issues arising from the use of processed files, including but not limited to corrupted output, quality degradation, or loss of document features (e.g., text selectability, form fields, signatures)."
+      ],
+      "capNote": "Because ZeroPDF is a free service with no revenue, no user accounts, and no collected user data, you acknowledge that these limitations are reasonable and essential to the provision of the Service. If you do not agree, your sole remedy is to discontinue use of the Service.",
+      "jurisdictionNote": "Some jurisdictions do not allow the exclusion of certain warranties or the limitation of liability for consequential damages. In such jurisdictions, our liability is limited to the maximum extent permitted by law."
+    },
+    "indemnification": {
+      "title": "7. Indemnification",
+      "body": "You agree to indemnify and hold harmless ZeroPDF from any claims, damages, liabilities, costs, or expenses (including reasonable legal fees) arising out of your use of the Service or your violation of these Terms."
+    },
+    "governingLaw": {
+      "title": "8. Governing Law",
+      "body": "These Terms shall be governed by and construed in accordance with applicable laws. Any disputes arising from these Terms or the use of the Service shall be resolved through good-faith discussions. For formal disputes, the laws of the jurisdiction where the ZeroPDF project is maintained shall apply."
+    },
+    "changes": {
+      "title": "9. Changes to These Terms",
+      "body": "We reserve the right to modify these Terms at any time. Changes will be effective immediately upon posting on this page. Your continued use of the Service after any changes constitutes acceptance of the new Terms. We encourage you to review this page periodically."
+    },
+    "contact": {
+      "title": "10. Contact",
+      "body": "For questions, concerns, or feedback about these Terms and Conditions, please contact us at info@zeropdf.org."
+    }
+  },
+  "tools": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "All PDF Tools",
+    "subtitle": "Every tool processes your files entirely in your browser — no uploads, no servers.",
+    "categories": {
+      "organize": "Organize & Manage",
+      "optimize": "Optimize",
+      "convert": "Convert",
+      "editAnnotate": "Edit & Annotate"
+    }
+  },
+  "about": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "About ZeroPDF",
+    "subtitle": "Built out of a simple belief: your documents should never leave your device.",
+    "story": {
+      "heading": "Our Story",
+      "body1": "I didn't want my PDFs on someone else's server, so I built this tool for fast, 100% local processing.",
+      "body2": "Like many people, I used online PDF tools for years — uploading sensitive contracts, tax documents, and personal files to servers I knew nothing about. One day it hit me: why am I sending my most private documents to a stranger's computer just to merge a few pages or compress a file?",
+      "body3": "The technology to process PDFs entirely in the browser already existed — WebAssembly, modern JavaScript engines, powerful client-side libraries. No one had put it all together in a way that was fast, reliable, and genuinely private. So I built ZeroPDF.",
+      "body4": "Today, ZeroPDF serves thousands of users who value their privacy. Every tool runs locally — compress, merge, split, convert, and more — without a single byte of your file ever touching a server. Because your documents are your business, not ours."
+    },
+    "mission": {
+      "heading": "Our Mission",
+      "items": [
+        {
+          "title": "Privacy Without Compromise",
+          "body": "We believe privacy shouldn't be a premium feature. Every tool on ZeroPDF is 100% client-side by design — not as an afterthought, but as the foundation everything is built on."
+        },
+        {
+          "title": "Fast, Free, No Account Required",
+          "body": "No sign-ups, no subscriptions, no hoops to jump through. Open the site, process your files, download the result. That's it. Your time is valuable — we don't waste it."
+        },
+        {
+          "title": "Radical Transparency",
+          "body": "ZeroPDF is a static website. There's no backend, no database, no hidden infrastructure. What you see is what you get. We can't access your files because there's literally nowhere for us to store them."
+        }
+      ]
+    },
+    "future": {
+      "heading": "What's Next",
+      "body": "ZeroPDF is and will always remain free to use — no account required. In the future, we plan to introduce optional premium features for power users who need advanced capabilities, with the same privacy-first approach. But the core tools you rely on today will stay free, forever."
+    },
+    "contact": {
+      "heading": "Get in Touch",
+      "body": "Have questions, feedback, or feature requests? We'd love to hear from you. Whether it's a bug report, a tool suggestion, or just a thank-you note — reach out anytime.",
+      "email": "info@zeropdf.org",
+      "website": "zeropdf.org"
+    }
+  },
+  "contactPage": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you. Questions, feedback, feature requests — reach out anytime.",
+    "email": {
+      "heading": "Email",
+      "body": "For general inquiries, support, or feedback, drop us a line at",
+      "address": "info@zeropdf.org"
+    },
+    "response": {
+      "heading": "Response Time",
+      "body": "We typically respond within 24-48 hours. Since ZeroPDF is a small, independent project, your patience and support mean the world to us."
+    },
+    "privacyNote": {
+      "heading": "Privacy Reminder",
+      "body": "Remember: we never have access to your files. If you're writing about a specific PDF issue, please describe what happened — but do not send us your documents. They never leave your device, and we can't receive them even if we wanted to."
+    },
+    "otherLinks": {
+      "heading": "Quick Links",
+      "faq": "Frequently Asked Questions",
+      "faqDesc": "Instant answers to common questions.",
+      "security": "Security",
+      "securityDesc": "How we keep your files private.",
+      "about": "About ZeroPDF",
+      "aboutDesc": "Our story and mission."
+    }
+  },
+  "extractPages": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Extract Pages",
+    "subtitle": "Extract specific pages from your PDF by entering page numbers or ranges.",
+    "pageCount": "{{count}} page(s) detected",
+    "enterRanges": "Enter page numbers",
+    "rangePlaceholder": "e.g., 1, 3, 5-7",
+    "extractBtn": "Extract Pages",
+    "processing": "Extracting pages...",
+    "complete": "Pages Extracted!",
+    "download": "Download PDF",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "label": "Drop your PDF here to extract pages",
+    "loading": "Reading PDF...",
+    "errorParsingRange": "Please enter valid page numbers.",
+    "errorOutOfBounds": "Please enter numbers between 1 and {{total}}.",
+    "failedExtract": "Failed to extract pages",
+    "failedRead": "Failed to read PDF",
+    "previewTitle": "Pages to extract ({{count}})",
+    "loadingPreviews": "Rendering previews...",
+    "previewLimitNotice": "Previewing the first {{limit}} of {{total}} pages to be extracted. All {{total}} pages will be included in the download.",
+    "previewUnavailable": "Preview unavailable",
+    "pageLabel": "Page {{num}}",
+    "parsingRanges": "Parsing page ranges...",
+    "savingDocument": "Saving document...",
+    "copyingPages": "Copying pages...",
+    "loadingPdf": "Loading PDF..."
+  },
+  "alternateMix": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Alternate & Mix",
+    "subtitle": "Interleave pages from two PDF files into a single document.",
+    "fileA": "First PDF",
+    "fileB": "Second PDF",
+    "awaitingFile": "Waiting for another PDF",
+    "dropFileA": "Drop the first PDF here",
+    "dropFileB": "Drop the second PDF here",
+    "mixBtn": "Alternate & Mix",
+    "processing": "Interleaving pages...",
+    "complete": "PDFs Mixed!",
+    "download": "Download PDF",
+    "tryAgain": "Try Again",
+    "needTwoFiles": "Please select both PDF files.",
+    "failedMix": "Failed to alternate and mix PDFs",
+    "readingDocuments": "Reading documents...",
+    "savingDocument": "Saving document...",
+    "loadingPdfs": "Loading PDFs...",
+    "renderingPreview": "Rendering preview...",
+    "pageSummary": "{{countA}} pages (A) + {{countB}} pages (B) → {{total}} pages mixed"
+  },
+  "pdfToText": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "PDF to Text",
+    "subtitle": "Extract all text content from your PDF and download it as a .txt file.",
+    "convertBtn": "Extract Text",
+    "processing": "Extracting text...",
+    "complete": "Text Extracted!",
+    "download": "Download .txt",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "label": "Drop your PDF here to extract text",
+    "loading": "Reading PDF...",
+    "pageCount": "{{count}} page(s) detected",
+    "failedExtract": "Failed to extract text",
+    "failedRead": "Failed to read PDF",
+    "extractingPage": "Extracting page {{current}} of {{total}}...",
+    "noText": "No text was found. Scanned pages are pictures and contain no text to extract."
+  },
+  "cropPdf": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Crop PDF",
+    "subtitle": "Trim margins from your PDF pages by defining custom crop boundaries.",
+    "margins": "Crop Margins",
+    "top": "Top",
+    "bottom": "Bottom",
+    "left": "Left",
+    "right": "Right",
+    "unit": "pixels",
+    "cropBtn": "Crop PDF",
+    "processing": "Cropping pages...",
+    "complete": "PDF Cropped!",
+    "download": "Download PDF",
+    "tryAgain": "Try Again",
+    "newFile": "New File",
+    "label": "Drop your PDF here to crop",
+    "failedCrop": "Failed to crop PDF",
+    "failedRead": "Failed to read PDF",
+    "readingDocument": "Reading document...",
+    "croppingPage": "Cropping page {{current}} of {{total}}...",
+    "applyToAll": "Apply to all pages",
+    "drawHint": "Drag on the page to select the area to keep"
+  },
+  "fillPdfForm": {
+    "title": "Fill PDF Form",
+    "subtitle": "Fill out interactive form fields in your PDF document.",
+    "label": "Drop your PDF here to fill form fields",
+    "loadingFields": "Reading form fields...",
+    "fieldsFound": "{{count}} form field(s) detected",
+    "noFields": "This PDF doesn't contain any form fields that can be filled.",
+    "noFieldsHint": "Try uploading a PDF with interactive form fields (AcroForms).",
+    "flattenLabel": "Flatten form fields after filling",
+    "flattenNote": "Once flattened, form fields become permanent static content and cannot be edited.",
+    "readOnlySignature": "Signature field — cannot be filled via this tool",
+    "readOnlyButton": "Push button — no action available",
+    "radioFallbackHint": "Enter the radio button option value",
+    "dropdownFallbackHint": "Enter the dropdown selection value",
+    "listboxFallbackHint": "Enter selected values (comma-separated)",
+    "applyBtn": "Fill Form Fields",
+    "processing": "Filling form fields...",
+    "complete": "Form Filled!",
+    "resultReady": "Your filled PDF is ready ({{size}})",
+    "filledCount": "{{filled}} of {{total}} field(s) filled successfully.",
+    "download": "Download Filled PDF",
+    "processAnother": "Process Another PDF",
+    "error": "Error",
+    "dismiss": "Dismiss",
+    "cancel": "Cancel",
+    "failedRead": "Failed to read PDF",
+    "failedFill": "Failed to fill form fields",
+    "encryptedError": "This PDF is encrypted and cannot be processed. Please remove the password first."
+  },
+  "fillAndSign": {
+    "privacyBadge": "Your Files Never Leave Your Device",
+    "title": "Sign PDF",
+    "subtitle": "Draw your signature and place it on your document.",
+    "drawSignature": "Draw Your Signature",
+    "signatureAlt": "Signature",
+    "clear": "Clear",
+    "page": "Page:",
+    "placeSignature": "Click to place signature on page",
+    "drawFirst": "Draw a signature above first",
+    "signBtn": "Apply Signature",
+    "cancel": "Cancel",
+    "processing": "Applying signature...",
+    "complete": "PDF Signed!",
+    "completeDesc": "Your signature has been added to page {{page}}.",
+    "download": "Download PDF",
+    "processAnother": "Process Another",
+    "label": "Drop your PDF here to sign",
+    "failedSign": "Failed to sign PDF",
+    "failedRead": "Failed to read PDF",
+    "readingDocument": "Reading document...",
+    "pageOption": "Page {{page}}"
+  },
+  "protectPdf": {
+    "title": "Protect PDF",
+    "subtitle": "Password-protect your PDF with AES-256 encryption. All processing happens locally in your browser.",
+    "label": "Drop your PDF here to protect",
+    "userPassword": "Open Password",
+    "userPasswordHint": "Required — users must enter this password to open the file.",
+    "ownerPassword": "Owner Password",
+    "ownerPasswordHint": "Required — used to remove protection or change permissions later. Please save this password securely.",
+    "ownerPasswordPlaceholder": "Enter owner password…",
+    "samePasswordHint": "Notice: Setting identical passwords allows recipients who open the file to also remove permission restrictions.",
+    "passwordPlaceholder": "Enter password…",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "permissions": "Allow Recipient To…",
+    "allowPrinting": "Print the document",
+    "allowHighQualityPrinting": "High-quality print (full resolution)",
+    "allowCopying": "Copy text and images",
+    "allowModifying": "Modify the document",
+    "allowAnnotating": "Add comments and annotations",
+    "allowFillingForms": "Fill in form fields",
+    "allowAssembling": "Assemble pages (insert, rotate, delete)",
+    "drmDisclaimer": "Note: Standard PDF permissions are enforced by compliant viewers, but are not designed as uncircumventable digital rights management (DRM).",
+    "protectBtn": "Protect PDF",
+    "cancel": "Cancel",
+    "processing": "Encrypting PDF…",
+    "complete": "PDF Protected!",
+    "completeDesc": "Your PDF has been encrypted with AES-256 and is ready to download.",
+    "download": "Download Protected PDF",
+    "processAnother": "Protect Another",
+    "tryAgain": "Try Again",
+    "failedProtect": "Failed to protect PDF"
+  },
+  "unlockPdf": {
+    "title": "Unlock PDF",
+    "subtitle": "Remove the password from a protected PDF. All processing happens locally in your browser.",
+    "label": "Drop your protected PDF here",
+    "password": "Open Password or Owner Password",
+    "passwordHint": "Enter the open password to decrypt, or the owner password to remove all restrictions.",
+    "passwordPlaceholder": "Enter password (leave blank if none)…",
+    "ownerRequiredHelp": "This PDF restricts modifications. The provided password only opens the file. Please provide the Owner Password to remove protection.",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "noPasswordNote": "If the PDF has no open password, you can leave this field blank and click Unlock — restrictions will still be removed if permitted.",
+    "unlockBtn": "Unlock PDF",
+    "cancel": "Cancel",
+    "processing": "Unlocking PDF…",
+    "complete": "PDF Unlocked!",
+    "completeDesc": "Password protection has been removed. The file is ready to download.",
+    "download": "Download Unlocked PDF",
+    "processAnother": "Unlock Another",
+    "tryAgain": "Try Again",
+    "failedUnlock": "Failed to unlock PDF"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "This page does not exist.",
+    "home": "Back to the home page"
+  }
+}

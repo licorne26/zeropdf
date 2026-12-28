@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+.wrangler/
+
+# Copied from node_modules by scripts/sync-wasm.mjs
+public/*.wasm
+
+# Real documents must never end up in the repository
+*.pdf
+
+# Local settings and secrets
+.env*
+!.env.example
+.dev.vars*
+*.local
+.claude/settings.local.json
+
+# Editors and systems
+.idea/
+.vscode/
+.DS_Store
+*.log

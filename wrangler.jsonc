@@ -1,0 +1,25 @@
+// zeropdf.org: the prerendered Vite build in dist/, served by Workers Static Assets.
+// Deploying a fork? Change "name" and "routes" here, and SOURCE_URL in src/site.ts.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zeropdf",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-09-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // /compress-pdf is served from compress-pdf.html; /compress-pdf/ and
+    // /compress-pdf.html redirect to it.
+    "html_handling": "drop-trailing-slash",
+    // Unknown paths get dist/404.html with a real 404 status, not the SPA shell.
+    "not_found_handling": "404-page",
+    // The Worker only exists to redirect the apex domain, so it sees pages but
+    // not the heavy static files (hashed bundles, WASM engines, fonts).
+    "run_worker_first": ["/*", "!/assets/*", "!/*.wasm"]
+  },
+  "routes": [
+    { "pattern": "www.zeropdf.org", "custom_domain": true },
+    { "pattern": "zeropdf.org", "custom_domain": true }
+  ],
+  "workers_dev": true
+}
