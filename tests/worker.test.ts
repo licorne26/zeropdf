@@ -19,3 +19,32 @@ test('other hosts are served from static assets', async () => {
     assert.equal(await response.text(), 'asset');
   }
 });
+
+const IMMUTABLE = 'public, max-age=31536000, immutable';
+
+const requestAsset = (status: number): Promise<Response> => worker.fetch(
+  new Request('https://www.zeropdf.org/assets/a.js'),
+  {
+    ASSETS: {
+      fetch: async () => new Response(status === 304 ? null : 'body', {
+        status,
+        headers: { 'Cache-Control': IMMUTABLE },
+      }),
+    },
+  },
+);
+
+test('existing assets keep their long-lived caching', async () => {
+  for (const status of [200, 304]) {
+    const response = await requestAsset(status);
+    assert.equal(response.status, status);
+    assert.equal(response.headers.get('Cache-Control'), IMMUTABLE);
+  }
+});
+
+test('missing assets are never cached', async () => {
+  const response = await requestAsset(404);
+  assert.equal(response.status, 404);
+  assert.equal(response.headers.get('Cache-Control'), 'no-store');
+  assert.equal(await response.text(), 'body');
+});
